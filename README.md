@@ -1,6 +1,6 @@
 <img src="assets/header.webp" alt="The Great Wave and Mount Fuji, with Arthur C. Clarke’s quote: “Any sufficiently advanced technology is indistinguishable from magic”" width="100%" />
 
-<h1 data-importer="text" align="center">Hey 👋 I'm Ángel Menendez</h1>
+<h1 data-importer="text" align="center">Hey 👋 I'm Ángel</h1>
 
 <h3 data-importer="text" align="center">Software Developer · AngelmzDev</h3>
 
@@ -9,7 +9,7 @@
 ###
 
 <div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/angelmzz/" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Ángel Menendez on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/angelmzz/" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="AngelmzDev on LinkedIn" /></a>
   <a href="https://www.youtube.com/@cafeybytes" target="_blank"><img src="https://img.shields.io/static/v1?message=Cafe%20y%20Bytes&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Café y Bytes on YouTube" /></a>
   <a href="https://www.tiktok.com/@cafeybytes_youtube" target="_blank"><img src="https://img.shields.io/static/v1?message=TikTok&logo=tiktok&label=&color=111111&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Café y Bytes on TikTok" /></a>
   <a href="https://angelmzdev.github.io/" target="_blank"><img src="https://img.shields.io/static/v1?message=Portfolio&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="My portfolio" /></a>
